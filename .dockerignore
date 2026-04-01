@@ -1,0 +1,10 @@
+.vscode
+.gitignore
+.coverage
+__pycache__
+.pytest_cache
+.env
+.env.dev
+.env.prod
+.env.test
+.venv
